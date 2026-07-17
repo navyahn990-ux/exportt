@@ -1,0 +1,555 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+body{
+    background-color: #f4fff0;
+    color: #333;
+}
+
+
+/* Navigation Bar */
+
+header{
+    background-color: #2e7d32;
+    padding: 15px 50px;
+}
+
+
+nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.logo{
+    color: white;
+    font-size: 30px;
+}
+
+
+ul{
+    display: flex;
+    list-style: none;
+}
+
+
+ul li{
+    margin-left: 30px;
+}
+
+
+ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+}
+
+
+ul li a:hover{
+    color: yellow;
+}
+
+
+
+/* Home Section */
+
+.home{
+    height: 450px;
+    background-image: url("images/farm.jpg");
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    padding-left: 70px;
+}
+
+
+.home div{
+    background-color: white;
+    padding: 35px;
+    width: 450px;
+    border-radius: 15px;
+    opacity: 0.9;
+}
+
+
+.home h2{
+    color: #2e7d32;
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+
+.home p{
+    font-size: 18px;
+    line-height: 1.5;
+}
+
+
+button{
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #2e7d32;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+
+button:hover{
+    background-color: #1b5e20;
+}
+.home{
+    height:450px;
+    background-size:cover;
+    background-position:center;
+    display:flex;
+    align-items:center;
+    padding-left:70px;
+    animation: slider 12s infinite;
+}
+
+
+@keyframes slider{
+
+    0%{
+        background-image:url("images/farm.jpg");
+    }
+
+    33%{
+        background-image:url("images/farm2.jpg");
+    }
+
+    66%{
+        background-image:url("images/farm3.jpg");
+    }
+
+    100%{
+        background-image:url("images/farm.jpg");
+    }
+
+}
+
+
+.hero-content{
+
+    background:white;
+    width:450px;
+    padding:35px;
+    border-radius:15px;
+    opacity:0.9;
+
+}
+
+
+/* Products Section */
+
+section{
+    padding: 50px;
+    text-align: center;
+}
+
+
+section h2{
+    color: #2e7d32;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+
+.product-container{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap:wrap;
+    margin-top:30px;
+}
+
+
+.card{
+    background-color: white;
+    width: 260px;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0px 0px 10px gray;
+    text-align:center;
+}
+
+
+.card img{
+    width: 100%;
+    height: 170px;
+    border-radius: 10px;
+    object-fit: cover;
+}
+
+
+.card h3{
+    color: #2e7d32;
+    margin: 15px 0;
+}
+
+
+.card p{
+    font-size: 16px;
+}
+
+
+
+/* Certifications */
+
+.certifications{
+    background-color: #e8f5e9;
+}
+
+
+.certifications p{
+    font-size: 20px;
+    line-height: 2;
+}
+
+
+
+/* Contact */
+
+#contact{
+    background-color: white;
+}
+
+
+#contact p{
+    font-size: 18px;
+    margin: 10px;
+}
+
+
+
+/* Footer */
+
+footer{
+    background-color: #2e7d32;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    font-size: 16px;
+}
+
+
+
+/* Mobile Responsive */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction: column;
+    }
+
+    ul{
+        margin-top: 15px;
+    }
+
+    .product-container{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .home{
+        padding-left: 20px;
+    }
+
+    .home div{
+        width: 90%;
+    }
+
+}
+.hero{
+
+    height:600px;
+    width:100%;
+
+    background-image:url("images/farm.jpg");
+    background-size:cover;
+    background-position:center;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    animation: changeImage 12s infinite;
+
+}
+
+
+.overlay{
+
+    background:rgba(0,0,0,0.5);
+
+    color:white;
+
+    text-align:center;
+
+    padding:40px;
+
+    border-radius:15px;
+
+}
+
+
+.overlay h1{
+
+    font-size:50px;
+    margin-bottom:20px;
+
+}
+
+
+.overlay p{
+
+    font-size:22px;
+
+}
+
+
+.overlay button{
+
+    margin-top:25px;
+
+    padding:15px 35px;
+
+    background:#4CAF50;
+
+    color:white;
+
+    border:none;
+
+    border-radius:25px;
+
+    font-size:18px;
+
+}
+
+
+
+/* Image Slider */
+
+@keyframes changeImage{
+
+
+0%{
+
+background-image:url("images/farm.jpg");
+
+}
+
+
+33%{
+
+background-image:url("images/farm2.jpg");
+
+}
+
+
+66%{
+
+background-image:url("images/farm3.jpg");
+
+}
+
+
+100%{
+
+background-image:url("images/farm.jpg");
+
+}
+
+
+}
+#contact{
+    background:#e8f5e9;
+}
+
+
+form{
+
+    width:400px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+
+}
+
+
+input, textarea{
+
+    padding:15px;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:16px;
+
+}
+
+
+textarea{
+
+    height:120px;
+    resize:none;
+
+}
+
+
+form button{
+
+    background:#2e7d32;
+    color:white;
+    padding:15px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+
+}
+
+
+form button:hover{
+
+    background:#1b5e20;
+
+}
+#trade{
+
+    background:#f4fff0;
+
+}
+
+
+.trade-container{
+
+    display:flex;
+    justify-content:center;
+    gap:40px;
+
+}
+
+
+.trade-card{
+
+    background:white;
+    width:350px;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 0 10px gray;
+
+}
+
+
+.trade-card h3{
+
+    color:#2e7d32;
+    font-size:25px;
+    margin-bottom:15px;
+
+}
+
+
+.trade-card p{
+
+    font-size:17px;
+    line-height:1.6;
+
+}
+
+
+.trade-card button{
+
+    margin-top:20px;
+
+}
+
+/* About Section */
+
+#about{
+    padding:60px 80px;
+    text-align:center;
+    background:#ffffff;
+}
+
+#about h2{
+    font-size:38px;
+    color:#2e7d32;
+    margin-bottom:20px;
+}
+
+#about p{
+    font-size:18px;
+    line-height:1.8;
+    color:#555;
+    max-width:900px;
+    margin:auto;
+}
+<section id="why">
+
+    <h2>Why Choose AgroBridge?</h2>
+
+    <div class="why-container">
+
+        <div class="why-card">
+            <h3>🌱 100% Organic</h3>
+            <p>We provide naturally grown, chemical-free agricultural products.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>🚢 Global Export</h3>
+            <p>Delivering premium Indian agricultural products to international markets.</p>
+        </div>
+
+        <div class="why-card">
+            <h3>✅ Quality Assured</h3>
+            <p>Every product is carefully inspected to meet international quality standards.</p>
+        </div>
+
+    </div>
+
+</section>
+/* Certifications */
+
+#certifications{
+    padding:60px;
+    background:#ffffff;
+    text-align:center;
+}
+
+#certifications h2{
+    color:#2e7d32;
+    font-size:38px;
+    margin-bottom:40px;
+}
+
+.certificate-container{
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    flex-wrap:wrap;
+}
+
+.certificate-container img{
+    width:140px;
+    height:140px;
+    object-fit:contain;
+    background:white;
+    border-radius:15px;
+    padding:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    transition:0.3s;
+}
+
+.certificate-container img:hover{
+    transform:scale(1.1);
+}
